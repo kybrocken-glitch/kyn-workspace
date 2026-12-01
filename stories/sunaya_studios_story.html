@@ -268,6 +268,7 @@ function updateBookLink(){
   document.getElementById('book').href = qs ? base + '?' + qs : base;
 }
 document.getElementById('book').addEventListener('click', e=>{
+  pingAnswer('book', 'clicked');
   e.stopPropagation();
 });
 </script>
